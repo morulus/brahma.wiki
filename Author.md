@@ -1,1 +1,0 @@
-Author of framework BrahmaJs — Vladimir Kalmykov (Morulus) <vladimirmorulus@gmail.com>. Under MIT license.
