@@ -4,6 +4,6 @@
 
 Author of framework BrahmaJs — Vladimir Kalmykov (Morulus) <vladimirmorulus@gmail.com>. Under MIT license.
 
-[[Вступление]]
+[[Знакомство]]
 
-[[Brahma и работа с селекторами|Brahma-и-работа-с-селекторами]]
+[[Работа с селекторами|Brahma-и-работа-с-селекторами]]
