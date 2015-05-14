@@ -1,3 +1,3 @@
 ### Brahma.js wiki
 
-[[my internal link|internal-ref]]
+[[my internal link|Notice-for-english-spaking]]
