@@ -1,1 +1,1 @@
-Welcome to the brahma wiki!
+### Brahma.js wiki
